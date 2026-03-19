@@ -1,4 +1,4 @@
-# Laser-Skin Thermal Interaction Simulation
+# NdYAG-Skin-Thermal-Model
 
 A comprehensive simulation framework for modeling laser-induced heating in human skin, combining Monte Carlo photon transport with the Pennes bioheat equation.
 
